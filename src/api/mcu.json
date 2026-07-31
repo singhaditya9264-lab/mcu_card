@@ -1,0 +1,125 @@
+[
+    {
+  "name": "Captain America: The First Avenger",
+  "id": "captain-america",
+  "img_url": "http://localhost:5173/MCU image/Captain America.jpg",
+  "rating": "6.9",
+  "description":  "Steve Rogers, a frail young man rejected for World War II military service, is transformed into the super-soldier Captain America and must stop the Red Skull from unleashing a terrible weapon on the world.",
+  "cast": ["Chris Evans", "Hugo Weaving", "Hayley Atwell"],
+  "genre": ["Action", "Adventure", "Sci-Fi"],
+  "watch_url": "https://ww2.filmyfly.faith/page-download/228/Captain-America-The-First-Avenger-2011-Hindi-English-Dual-Audio-MCU-Movie-BluRay-HD-ESub.html"
+},
+{
+  "name":"Thor: Love and Thunder",
+  "id":"thor-love",
+  "img_url":"http://localhost:5173/MCU image/Thor LT.jpg",
+  "rating":"7.3",
+  "description":"Thor sets out on a journey unlike anything he's ever faced, one of self-discovery, but his retirement is interrupted by a galactic killer known as Gorr the God Butcher, who seeks the extinction of the gods.",
+  "cast":["Chris Hemsworth", "Natalie Portman", "Christian Bale"],
+  "genre":["Action", "Adventure", "Sci-Fi"],
+  "watch_url":"https://ww2.filmyfly.faith/page-download/3036/Thor-Love-and-Thunder-2022-Hindi-English-Dual-Audio-MCU-Hollywood-Movie-BluRay-HD-ESub.html"
+
+  
+},
+{
+  "name":"Avengers: Infinity War",
+  "id":"infinity-war",
+  "img_url":"http://localhost:5173/MCU image/Infinity War.jpg",
+  "rating":"7.5",
+  "description":"The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe.",
+  "cast":["Robert Downey Jr.", "Chris Hemsworth", "Mark Ruffalo"],
+  "genre":["Action", "Adventure", "Sci-Fi"],
+  "watch_url":"https://ww2.filmyfly.faith/page-download/3566/Avengers-Infinity-War-2018-MCU-Hindi-English-BluRay-Dual-Audio-Full-Movie-HD-ESub.html"
+
+  
+},
+{
+  "name":"Avengers: Endgame",
+  "id":"avg-end",
+  "img_url":"http://localhost:5173/MCU image/Endgame.jpg",
+  "rating":"8.9",
+  "description":"After the devastating events of Avengers: Infinity War, the universe is in ruins. With the help of remaining allies, the Avengers assemble once more to reverse Thanos' actions and restore balance to the universe.",
+  "cast":["Robert Downey Jr.", "Chris Evans", "Mark Ruffalo"],
+  "genre":["Action", "Adventure", "Sci-Fi"],
+  "watch_url":"https://ww2.filmyfly.faith/page-download/3567/Avengers-Endgame-2019-MCU-Hindi-English-BluRay-Dual-Audio-Full-Movie-HD-ESub.html"
+
+  
+},
+
+{
+  "name":"Doctor Strange in the Multiverse of Madness",
+  "id":"doctor-strange",
+  "img_url":"http://localhost:5173/MCU image/Docter Strange multi.jpg",
+  "rating":"7.2",
+  "description":"Dr. Stephen Strange casts a forbidden spell that opens the door to the multiverse, including alternate versions of himself, whose threat to humanity is too great for the combined forces of Strange, Wong, and Wanda Maximoff to handle.",
+  "cast":["Benedict Cumberbatch", "Elizabeth Olsen", "Chiwetel Ejiofor"],
+  "genre":["Action", "Adventure", "Sci-Fi"],
+  "watch_url":"https://ww2.filmyfly.faith/page-download/2852/Doctor-Strange-in-the-Multiverse-of-Madness-2022-Hindi-English-Dual-Audio-MCU-Hollywood-Movie-BluRay-HD-ESub.html"
+
+  
+},
+{
+  "name":"Black Panther: Wakanda Foreve",
+  "id":"black-panther",
+  "img_url":"http://localhost:5173/MCU image/Black Panther.jpg",
+  "rating":"8.5",
+  "description":"Queen Ramonda, Shuri, M'Baku, Okoye and the Dora Milaje fight to protect their nation from intervening world powers in the wake of King T'Challa's death, while trying to forge a new path for the kingdom of Wakanda.",
+  "cast":["Letitia Wright", "Lupita Nyong'o", "Danai Gurira"],
+  "genre":["Action", "Adventure", "Sci-Fi"],
+  "watch_url":"https://ww2.filmyfly.faith/page-download/3353/Black-Panther-Wakanda-Forever-2022-Hindi-English-Dual-Audio-MCU-Hollywood-Movie-BluRay-HD-ESub.html"
+
+  
+},
+
+{
+  "name":"Avengers: Age of Ultron",
+  "id":"age-ultron",
+  "img_url":"http://localhost:5173/MCU image/Age of Ultron.jpg",
+  "rating":"9.1",
+  "description":"When Tony Stark and Bruce Banner try to jump-start a dormant peacekeeping program called Ultron, things go horribly wrong and it's up to Earth's mightiest heroes to stop the villainous Ultron from enacting his terrible plan.",
+  "cast":["Robert Downey Jr.", "Chris Hemsworth", "Mark Ruffalo"],
+  "genre":["Action", "Adventure", "Sci-Fi"],
+  "watch_url":"https://ww2.filmyfly.faith/page-download/3565/Avengers-Age-of-Ultron-2015-MCU-Hindi-English-BluRay-Dual-Audio-Full-Movie-HD-ESub.html"
+
+  
+},
+
+{
+  "name":"Black Widow",
+  "id":"black-widow",
+  "img_url":"http://localhost:5173/MCU image/Scarlet Witch.jpg",
+  "rating":"7.7",
+  "description":"Natasha Romanoff confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises, forcing her to reunite with her former family.",
+  "cast":["Scarlett Johansson", "Florence Pugh", "David Harbour"],
+  "genre":["Action", "Adventure", "Sci-Fi"],
+  "watch_url":"https://ww2.filmyfly.faith/page-download/2171/Black-Widow-2021-MCU-Hindi-Dubbed-Full-Movie-ESub-HD.html"
+
+  
+},
+{
+  "name":"Iron Man",
+  "id":"iron-man",
+  "img_url":"http://localhost:5173/MCU image/Iron Man.jpg",
+  "rating":"7.9",
+  "description":"Billionaire engineer Tony Stark builds a powered exoskeleton suit to escape captivity, then uses it to become the armored superhero Iron Man.",
+  "cast":["Robert Downey Jr.", "Gwyneth Paltrow", "Jeff Bridges"],
+  "genre":["Action", "Adventure", "Sci-Fi"],
+  "watch_url":"https://ww2.filmyfly.faith/page-download/1359/Iron-Man-2008-Hollywood-Hindi-Movie-Bluray.html"
+
+  
+},
+
+{
+  "name":"Spider-Man: Homecoming",
+  "id":"spider-man",
+  "img_url":"http://localhost:5173/MCU image/Spider man 3.jpg",
+  "rating":"6.9",
+  "description": "Peter Parker balances his life as an ordinary high school student in Queens with his superhero alter-ego Spider-Man, as he faces off against a new villain, the Vulture.",
+  "cast":["Tom Holland", "Michael Keaton", "Robert Downey Jr."],
+  "genre":["Action", "Adventure", "Sci-Fi"],
+  "watch_url":"https://multimovies.study/movies/spider-man-homecoming/"
+
+  
+}
+
+]
